@@ -1,0 +1,23 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  
+  <servlet>
+  	<servlet-name>Spring</servlet-name>
+  	<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
+  	  <multipart-config>
+<!--         <max-file-size>20971520</max-file-size> 20 MB
+        <max-request-size>41943040</max-request-size> 40 MB
+        <file-size-threshold>0</file-size-threshold> -->
+    </multipart-config>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>Spring</servlet-name>
+  	<url-pattern>/</url-pattern>
+  </servlet-mapping>
+
+</web-app>

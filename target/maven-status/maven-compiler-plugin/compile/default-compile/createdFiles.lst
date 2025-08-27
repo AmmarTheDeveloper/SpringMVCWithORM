@@ -1,0 +1,8 @@
+com\spring\mvc\orm\entities\Student.class
+com\spring\mvc\orm\controller\StaticController.class
+com\spring\mvc\orm\entities\User.class
+com\spring\mvc\orm\service\UserService.class
+com\spring\mvc\orm\controller\FormController.class
+com\spring\mvc\orm\controller\UserController.class
+com\spring\mvc\orm\dao\UserDao.class
+com\spring\mvc\orm\entities\Address.class
